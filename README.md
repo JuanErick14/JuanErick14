@@ -1,6 +1,6 @@
 [![Juan Erick Esquivel Vargas · Analista Programador · Full Stack · MarTech · Lima, Perú](./assets/portada.svg)](https://juanerick.dev/)
 
-**[Portafolio ↗](https://juanerick.dev/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/juan-esquivel-vargas/) &nbsp; · &nbsp; [CV en español](https://juanerick.dev/CV/Juan-Erick-CV-ES.pdf) &nbsp; · &nbsp; [English résumé](https://juanerick.dev/CV/Juan-Erick-CV-EN.pdf) &nbsp; · &nbsp; [Contacto](https://juanerick.dev/#contact)**
+**[Portafolio ↗](https://juanerick.dev/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/juan-esquivel-vargas/) &nbsp; · &nbsp; [CV en español](https://juanerick.dev/CV/Juan-Erick-CV-ES.pdf?v=20261217) &nbsp; · &nbsp; [English résumé](https://juanerick.dev/CV/Juan-Erick-CV-EN.pdf?v=20261217) &nbsp; · &nbsp; [Contacto](https://juanerick.dev/#contact)**
 
 ## ¿Qué pasa después de que alguien envía un formulario?
 
@@ -15,13 +15,13 @@ Esa pregunta conecta mi trabajo en **análisis funcional, desarrollo full stack 
 | **¿A qué asesor le corresponde?** | Documenté reglas de calificación y reparto, notificaciones y tiempos de primera respuesta para evaluar alternativas de CRM. |
 | **¿Cuántos contactos se concretaron?** | Conecté Google Sheets con un panel en JavaScript mediante una API en Apps Script. Marketing y ventas pueden comparar prospectos recibidos y contactados. |
 
-**[Explorar los cuatro casos y probar la demo →](https://juanerick.dev/#cases)**　·　[Read the case studies in English](https://juanerick.dev/en/#cases)
+**[Explorar los cuatro casos →](https://juanerick.dev/#cases)**　·　[Read the case studies in English](https://juanerick.dev/en/#cases)
 
 ### Experiencia
 
 **Geosatelital Perú E.I.R.L.** · Programador Web Full Stack y Especialista MarTech  
-Septiembre de 2025 – actualidad  
-Integro campañas, formularios y CRM. Traduzco las necesidades de marketing y ventas en reglas de negocio, aplicaciones y métricas de seguimiento.
+Septiembre de 2025 – diciembre de 2026  
+Integré campañas, formularios y CRM. Traduje las necesidades de marketing y ventas en reglas de negocio, aplicaciones y métricas de seguimiento.
 
 **Tecnología Flexográfica S.A.C.** · Desarrollador Web Full Stack  
 Noviembre de 2023 – septiembre de 2025  
